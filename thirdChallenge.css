@@ -68,7 +68,6 @@ nav {
     border-top: 3px solid hsl(180, 62%, 55%);
     background-color: hsl(0, 0%, 100%); 
     width: 230px;
-    height: 140px; 
     padding: 15px;
 }
 
@@ -76,7 +75,6 @@ nav {
     border-top: 3px solid hsl(0, 78%, 62%);
     background-color: hsl(0, 0%, 100%);
      width: 230px;
-    height: 140px; 
     margin-bottom: 15px;
     padding: 15px;
 }
@@ -85,7 +83,6 @@ nav {
    background-color: hsl(0, 0%, 100%);   
     border-top: 3px solid hsl(34, 97%, 64%);
      width: 230px;
-    height: 140px; 
     margin-top: 20px;
     padding: 15px;
 }
@@ -94,7 +91,6 @@ article {
      background-color: hsl(0, 0%, 100%);
     border-top: 3px solid hsl(212, 86%, 64%);
     width: 230px;
-    height: 140px;
     padding: 15px; 
     
 }
